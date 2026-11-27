@@ -1,88 +1,79 @@
-<h1 align="center">Hi, I'm Kaisar Hameed 👋</h1>
-<h3 align="center">React Native (Expo) Developer • Building mobile products end-to-end</h3>
+<a href="https://kaisarsofi.com"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/hero-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/hero-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I'm Kaisar Sofi. I build and ship mobile and web products end-to-end."></picture></a>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kaisarsofi&label=Profile%20views&color=0e75b6&style=flat" alt="kaisarsofi" />
+<a href="https://www.linkedin.com/in/kaisar-hameed-31b46a238/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-linkedin-dark.svg"><img src="assets/badge-linkedin-light.svg" height="44" alt="LinkedIn"></picture></a>
+<a href="https://x.com/kaisar__sofi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-x-dark.svg"><img src="assets/badge-x-light.svg" height="44" alt="X @kaisar__sofi"></picture></a>
+<a href="https://instagram.com/kaisar_sofi_"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-instagram-dark.svg"><img src="assets/badge-instagram-light.svg" height="44" alt="Instagram"></picture></a>
+<a href="https://kaisarsofi.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-site-dark.svg"><img src="assets/badge-site-light.svg" height="44" alt="kaisarsofi.com"></picture></a>
+</p>
+
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/github-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/github-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="On GitHub: 3,301 contributions in the last year"></picture>
+
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-6m-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-6m-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-6m-dark.svg"><img src="assets/graph-6m-light.svg" width="100%" alt="2,608 contributions in the last 6 months"></picture>
+
+<details><summary>Last 12 months: 3,301 contributions</summary>
+
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-12m-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-12m-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-12m-dark.svg"><img src="assets/graph-12m-light.svg" width="100%" alt="3,301 contributions in the last 12 months"></picture>
+
+</details>
+
+<details><summary>2026: 3,185 contributions</summary>
+
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-2026-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2026-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2026-dark.svg"><img src="assets/graph-2026-light.svg" width="100%" alt="3,185 contributions in 2026"></picture>
+
+</details>
+
+<details><summary>2025: 722 contributions</summary>
+
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-2025-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2025-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2025-dark.svg"><img src="assets/graph-2025-light.svg" width="100%" alt="722 contributions in 2025"></picture>
+
+</details>
+
+<details><summary>2024: 111 contributions</summary>
+
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-2024-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2024-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2024-dark.svg"><img src="assets/graph-2024-light.svg" width="100%" alt="111 contributions in 2024"></picture>
+
+</details>
+
+<details><summary>2023: 123 contributions</summary>
+
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-2023-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2023-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2023-dark.svg"><img src="assets/graph-2023-light.svg" width="100%" alt="123 contributions in 2023"></picture>
+
+</details>
+
+<details><summary>2022: 17 contributions</summary>
+
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-2022-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2022-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2022-dark.svg"><img src="assets/graph-2022-light.svg" width="100%" alt="17 contributions in 2022"></picture>
+
+</details>
+
+<details><summary>2021: 1 contributions</summary>
+
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-2021-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-2021-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-2021-dark.svg"><img src="assets/graph-2021-light.svg" width="100%" alt="1 contributions in 2021"></picture>
+
+</details>
+
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/line-30d-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/line-30d-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/line-30d-dark.svg"><img src="assets/line-30d-light.svg" width="100%" alt="Contributions in the last 30 days"></picture>
+
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/whoami-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/whoami-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/whoami-dark.svg"><img src="assets/whoami-light.svg" width="100%" alt="Kaisar, senior software developer, Kashmir. I take React Native apps from architecture to the App Store and Play Store."></picture>
+
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/stack-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/stack-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="My stack: React Native, Expo, TypeScript, Firebase, Next.js, React, Tailwind CSS, TanStack Query, Zustand, Node.js, NestJS, BullMQ, Redis, MongoDB, Zod, Git, Figma, Yarn, Jest"></picture>
+
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/label-ship-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/label-ship-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/label-ship-dark.svg"><img src="assets/label-ship-light.svg" width="100%" alt="What I ship"></picture>
+
+<p align="center">
+<a href="https://nikahfyme.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-nikahfyme-dark.svg"><img src="assets/app-nikahfyme-light.svg" width="49%" alt="Nikahfyme: A trusted matrimony app for the Muslim community."></picture></a>
+<a href="https://miyatravel.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-miyatravel-dark.svg"><img src="assets/app-miyatravel-light.svg" width="49%" alt="MiyaTravel: Travel CRM and agency management software: leads, quotes, itineraries."></picture></a>
+<a href="https://kashmircalls.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-kashmircalls-dark.svg"><img src="assets/app-kashmircalls-light.svg" width="49%" alt="KashmirCalls: Kashmir tour packages, destination guides and local travel insights."></picture></a>
+<a href="https://github.com/kaisarsofi/html-to-pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-html-to-pdf-dark.svg"><img src="assets/app-html-to-pdf-light.svg" width="49%" alt="html-to-pdf: Any element into a real PDF in the browser, with selectable text."></picture></a>
+<a href="https://github.com/kaisarsofi/react-native-tour-guide"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-tour-guide-dark.svg"><img src="assets/app-tour-guide-light.svg" width="49%" alt="Tour Guide: Spotlight walkthroughs and onboarding tours for React Native."></picture></a>
+<a href="https://github.com/kaisarsofi/strollo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-strollo-dark.svg"><img src="assets/app-strollo-light.svg" width="49%" alt="Strollo: A tiny 3D desk buddy that reminds you to drink water, stretch and rest."></picture></a>
 </p>
 
 <p align="center">
-  I build and ship production React Native apps — from architecture to App Store / Play Store release.
-  Recently shipped <b>Nikahfyme</b>, a matrimony app for the Muslim community, and maintain an
-  open-source onboarding/tour library for React Native.
-</p>
-
----
-
-### 🚀 Recent Work
-
-- **[Nikahfyme](https://nikahfyme.com)** — Muslim matrimony app
-  📱 [App Store](https://apps.apple.com/in/app/nikahfyme/id6745527703?ref=website) · [Google Play](https://play.google.com/store/apps/details?id=com.nikahfyme.app&ref=website)
-- **[KashmirCalls](https://kashmircalls.com)** — web platform
-- **[MiyaTravel](https://miyatravel.com)** — travel booking platform
-- **react-native-tour-guide** — open-source spotlight/walkthrough tour library for React Native apps
-
-### 🌱 Currently
-
-Focused on React Native + Expo, building polished mobile UX, native module integration, and open-source tooling for developer onboarding flows.
-
-All projects: **[kaisarsofi.github.io](https://kaisarsofi.github.io/)**
-
-📫 Reach me at **kaisersofi.ks2515@gmail.com**
-
----
-
-### 🌐 Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kaisar-hameed-31b46a238/)
-[![X](https://img.shields.io/badge/X-%23000000.svg?logo=X&logoColor=white)](https://x.com/kaisar__sofi)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/kaisar_sofi_)
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=100007591337219)
-[![Discord](https://img.shields.io/badge/Discord-kaisarsofi-%235865F2.svg?logo=discord&logoColor=white)](https://discord.com/users/kaisarsofi)
-
-### 🛠️ Core Stack
-
-**Mobile**
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=%23D04A37)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white)
-
-**Frontend**
-![Next.js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![TanStack Query](https://img.shields.io/badge/react_query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
-![Zustand](https://img.shields.io/badge/zustand-433E38?style=for-the-badge&logo=react&logoColor=white)
-
-**Backend**
-![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![BullMQ](https://img.shields.io/badge/bullmq-%23DD2C00.svg?style=for-the-badge&logo=redis&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Zod](https://img.shields.io/badge/zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
-
-**Tools**
-![Git](https://img.shields.io/badge/Git-fc6d26?style=for-the-badge&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white)
-![Jest](https://img.shields.io/badge/jest-%23C21325.svg?style=for-the-badge&logo=jest&logoColor=white)
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kaisarsofi&theme=dark&hide_border=false&include_all_commits=false&count_private=false" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaisarsofi&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" />
+<sub>more ships: <a href="https://github.com/kaisarsofi/react-native-phone-input">react-native-phone-input</a></sub>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kaisarsofi&theme=dark&hide_border=false" />
+<sub>Numbers redrawn every night by a GitHub Action · <a href="https://kaisarsofi.com">kaisarsofi.com</a></sub>
 </p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/kaisarsofi/kaisarsofi/output/snake.svg" alt="Snake animation" />
-</p>
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->

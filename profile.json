@@ -1,0 +1,231 @@
+{
+  "login": "kaisarsofi",
+  "firstName": "Kaisar",
+  "displayName": "Kaisar Sofi",
+  "initial": "K",
+  "site": {
+    "label": "kaisarsofi.com",
+    "url": "https://kaisarsofi.com"
+  },
+  "tagline": "I build and ship mobile and web products end-to-end.",
+  "tags": [
+    "React Native",
+    "Next.js",
+    "NestJS",
+    "open source"
+  ],
+  "terminal": {
+    "host": "kaisar:kashmir",
+    "role": "senior software developer",
+    "place": "Kashmir",
+    "about": "I take React Native apps from architecture to the App Store and Play Store.",
+    "now": [
+      "Polished mobile UX and native module integration with Expo",
+      "html-to-pdf: real, selectable PDFs straight from the browser",
+      "react-native-tour-guide: spotlight tours that feel native"
+    ]
+  },
+  "links": [
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "color": "blue",
+      "url": "https://www.linkedin.com/in/kaisar-hameed-31b46a238/"
+    },
+    {
+      "id": "x",
+      "label": "X @kaisar__sofi",
+      "color": "purple",
+      "url": "https://x.com/kaisar__sofi"
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "color": "red",
+      "url": "https://instagram.com/kaisar_sofi_"
+    },
+    {
+      "id": "site",
+      "label": "kaisarsofi.com",
+      "color": "teal",
+      "url": "https://kaisarsofi.com"
+    }
+  ],
+  "projects": [
+    {
+      "id": "nikahfyme",
+      "name": "Nikahfyme",
+      "url": "https://nikahfyme.com",
+      "image": "nikahfyme.png",
+      "badge": "Google Play + App Store",
+      "color": "red",
+      "lines": [
+        "A trusted matrimony app for the",
+        "Muslim community."
+      ],
+      "chips": [
+        "Android",
+        "iPhone",
+        "React Native"
+      ],
+      "footer": "live on both stores"
+    },
+    {
+      "id": "miyatravel",
+      "name": "MiyaTravel",
+      "url": "https://miyatravel.com",
+      "badge": "live on the web",
+      "color": "amber",
+      "lines": [
+        "Travel CRM and agency management",
+        "software: leads, quotes, itineraries."
+      ],
+      "chips": [
+        "web",
+        "CRM",
+        "SaaS"
+      ],
+      "footer": "miyatravel.com",
+      "logo": {
+        "light": "miyatravel.png",
+        "dark": "miyatravel-dark.png"
+      }
+    },
+    {
+      "id": "kashmircalls",
+      "name": "KashmirCalls",
+      "url": "https://kashmircalls.com",
+      "badge": "live on the web",
+      "color": "green",
+      "lines": [
+        "Kashmir tour packages, destination",
+        "guides and local travel insights."
+      ],
+      "chips": [
+        "web",
+        "travel"
+      ],
+      "footer": "kashmircalls.com",
+      "logo": {
+        "light": "kashmircalls.svg",
+        "dark": "kashmircalls.svg",
+        "background": "#fbf6ee"
+      }
+    },
+    {
+      "id": "html-to-pdf",
+      "name": "html-to-pdf",
+      "url": "https://github.com/kaisarsofi/html-to-pdf",
+      "glyph": "PDF",
+      "badge": "open source · MIT",
+      "color": "blue",
+      "lines": [
+        "Any element into a real PDF in the",
+        "browser, with selectable text."
+      ],
+      "chips": [
+        "TypeScript",
+        "no server",
+        "npm"
+      ],
+      "package": "@kaisarsofi/html-to-pdf",
+      "repo": "html-to-pdf"
+    },
+    {
+      "id": "tour-guide",
+      "name": "Tour Guide",
+      "url": "https://github.com/kaisarsofi/react-native-tour-guide",
+      "glyph": "◎",
+      "badge": "open source · MIT",
+      "color": "purple",
+      "lines": [
+        "Spotlight walkthroughs and onboarding",
+        "tours for React Native."
+      ],
+      "chips": [
+        "React Native",
+        "Expo",
+        "npm"
+      ],
+      "package": "@kaisarsofi/react-native-tour-guide",
+      "repo": "react-native-tour-guide"
+    },
+    {
+      "id": "strollo",
+      "name": "Strollo",
+      "url": "https://github.com/kaisarsofi/strollo",
+      "logo": {
+        "light": "strollo.png",
+        "dark": "strollo.png"
+      },
+      "badge": "free · macOS · MIT",
+      "color": "teal",
+      "lines": [
+        "A tiny 3D desk buddy that reminds you",
+        "to drink water, stretch and rest."
+      ],
+      "chips": [
+        "Swift",
+        "macOS",
+        "menu bar"
+      ],
+      "footer": "download from GitHub releases"
+    }
+  ],
+  "more": [
+    {
+      "name": "react-native-phone-input",
+      "url": "https://github.com/kaisarsofi/react-native-phone-input"
+    }
+  ],
+  "packages": [
+    "@kaisarsofi/react-native-tour-guide",
+    "@kaisarsofi/html-to-pdf",
+    "@kaisarsofi/react-native-phone-input"
+  ],
+  "stack": [
+    {
+      "group": "Mobile",
+      "color": "blue",
+      "items": [
+        "React Native",
+        "Expo",
+        "TypeScript",
+        "Firebase"
+      ]
+    },
+    {
+      "group": "Frontend",
+      "color": "purple",
+      "items": [
+        "Next.js",
+        "React",
+        "Tailwind CSS",
+        "TanStack Query",
+        "Zustand"
+      ]
+    },
+    {
+      "group": "Backend",
+      "color": "green",
+      "items": [
+        "Node.js",
+        "NestJS",
+        "BullMQ",
+        "Redis",
+        "MongoDB",
+        "Zod"
+      ]
+    },
+    {
+      "group": "Tools",
+      "color": "amber",
+      "items": [
+        "Git",
+        "Figma",
+        "Yarn",
+        "Jest"
+      ]
+    }
+  ]
+}
